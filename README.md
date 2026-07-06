@@ -1,48 +1,53 @@
 # 😊 AI Sentiment Analysis Tool
 
-An end-to-end **Machine Learning** project that analyzes the sentiment of user reviews and classifies them as **Positive** or **Negative** using **Natural Language Processing (NLP)** and **Logistic Regression**.
+A Machine Learning-based Sentiment Analysis application that predicts whether a user review is **Positive** or **Negative** using **Natural Language Processing (NLP)** and **Logistic Regression**.
 
-The application is built with **Python**, **Scikit-learn**, and **Streamlit**, providing an interactive web interface for real-time sentiment prediction.
+This project includes both a **Command Line Interface (CLI)** and an interactive **Streamlit Web Application**.
+
+---
+
+## 📸 Application Preview
+
+![AI Sentiment Analysis Tool](images/app.png)
 
 ---
 
 ## 🚀 Features
 
-- 📊 Sentiment Analysis using Machine Learning
-- 🧹 Text Preprocessing (Lowercasing, Cleaning, Removing Punctuation)
-- 🔤 TF-IDF Vectorization
-- 🤖 Logistic Regression Classifier
-- 📈 Model Evaluation using:
-  - Accuracy Score
-  - Classification Report
-  - Confusion Matrix
-- 🌐 Interactive Streamlit Web Application
-- 💾 Model Persistence using Joblib
-- ⚡ Real-time Sentiment Prediction
+- ✅ Predicts Positive or Negative sentiment
+- ✅ Text preprocessing using NLP techniques
+- ✅ TF-IDF Vectorization
+- ✅ Logistic Regression Machine Learning Model
+- ✅ Interactive Streamlit Web Application
+- ✅ Command Line Interface (CLI)
+- ✅ Clean and modular project structure
+- ✅ Easy to use and extend
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
-| Category | Technologies |
-|----------|--------------|
-| Programming Language | Python 3 |
-| Machine Learning | Scikit-learn |
-| Data Processing | Pandas, NumPy |
-| NLP | TF-IDF Vectorizer |
-| Model | Logistic Regression |
-| Web Framework | Streamlit |
-| Model Storage | Joblib |
+- Python
+- Streamlit
+- Scikit-learn
+- Pandas
+- Joblib
+- Natural Language Processing (NLP)
+- TF-IDF Vectorizer
+- Logistic Regression
 
 ---
 
-## 📂 Project Structure
+## 📁 Project Structure
 
-```
-Syntexchub_Sentiment_Analysis_Tool
+```text
+Syntecxhub_AI-Sentiment-Analysis-Tool/
 │
 ├── dataset/
 │   └── reviews.csv
+│
+├── images/
+│   └── app.png
 │
 ├── model/
 │   ├── sentiment_model.pkl
@@ -50,8 +55,8 @@ Syntexchub_Sentiment_Analysis_Tool
 │
 ├── src/
 │   ├── preprocess.py
-│   ├── train_model.py
-│   └── predict.py
+│   ├── predict.py
+│   └── train_model.py
 │
 ├── app.py
 ├── streamlit_app.py
@@ -62,78 +67,21 @@ Syntexchub_Sentiment_Analysis_Tool
 
 ---
 
-## 📊 Dataset
+## ⚙️ Installation
 
-- **Dataset:** IMDb Movie Reviews Dataset
-- **Size:** 50,000 Reviews
-- **Classes:**
-  - Positive
-  - Negative
-
-The dataset is evenly balanced with positive and negative reviews, making it suitable for binary sentiment classification.
-
----
-
-## ⚙️ Machine Learning Workflow
-
-1. Load Dataset
-2. Clean Text
-3. TF-IDF Feature Extraction
-4. Split Dataset into Training & Testing Sets
-5. Train Logistic Regression Model
-6. Evaluate Model Performance
-7. Save Model
-8. Predict Sentiment using Streamlit Web App
-
----
-
-## 📈 Model Performance
-
-| Metric | Value |
-|---------|--------|
-| Model | Logistic Regression |
-| Feature Extraction | TF-IDF |
-| Accuracy | ~89% |
-
-The model demonstrates strong performance on the IMDb review dataset and provides reliable predictions for positive and negative sentiments.
-
----
-
-## ▶️ Installation
-
-Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Nupursharma4114/Syntexchub_Sentiment_Analysis_Tool.git
+git clone https://github.com/Nupursharma4114/Syntecxhub_AI-Sentiment-Analysis-Tool.git
 ```
 
-Move into the project folder
+### 2. Move into the Project Directory
 
 ```bash
-cd Syntexchub_Sentiment_Analysis_Tool
+cd Syntecxhub_AI-Sentiment-Analysis-Tool
 ```
 
-Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate the virtual environment
-
-### Windows
-
-```bash
-venv\Scripts\activate
-```
-
-### macOS/Linux
-
-```bash
-source venv/bin/activate
-```
-
-Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -143,107 +91,121 @@ pip install -r requirements.txt
 
 ## 🧠 Train the Model
 
+Run:
+
 ```bash
 python src/train_model.py
 ```
 
+This will:
+
+- Load the dataset
+- Clean the text
+- Convert text into TF-IDF vectors
+- Train the Logistic Regression model
+- Save the trained model and vectorizer
+
 ---
 
-## 🌐 Run the Web Application
+## 💻 Run the Command Line Version
+
+```bash
+python app.py
+```
+
+Example:
+
+```text
+Enter a review:
+This phone is amazing!
+
+Predicted Sentiment:
+Positive
+```
+
+---
+
+## 🌐 Run the Streamlit Web App
 
 ```bash
 streamlit run streamlit_app.py
 ```
 
-Open your browser and visit:
+Then open:
 
-```
+```text
 http://localhost:8501
 ```
 
 ---
 
-## 💡 Example Inputs
+## 🔄 Machine Learning Workflow
 
-### Positive
-
-```
-This phone is amazing.
-```
-
-```
-Excellent customer service.
-```
-
-```
-I absolutely loved this movie.
-```
-
----
-
-### Negative
-
-```
-Worst product ever.
-```
-
-```
-This is terrible.
-```
-
-```
-Very disappointing experience.
+```text
+User Review
+     │
+     ▼
+Text Cleaning
+     │
+     ▼
+TF-IDF Vectorization
+     │
+     ▼
+Logistic Regression Model
+     │
+     ▼
+Sentiment Prediction
 ```
 
 ---
 
-## 📷 Screenshots
+## 📊 Model Information
 
-### Streamlit Home Page
+| Feature | Value |
+|---------|-------|
+| Algorithm | Logistic Regression |
+| Feature Extraction | TF-IDF Vectorizer |
+| Dataset | Movie Reviews Dataset |
+| Accuracy | **≈ 89%** |
 
-_Add a screenshot here_
+---
 
-### Prediction Result
+## 🎯 Sample Predictions
 
-_Add a screenshot here_
+| Review | Prediction |
+|---------|------------|
+| This phone is amazing! | 😊 Positive |
+| I absolutely loved this movie. | 😊 Positive |
+| Worst product ever. | 😞 Negative |
+| This is terrible. | 😞 Negative |
 
 ---
 
 ## 🔮 Future Improvements
 
-- Multi-class Sentiment Analysis (Positive, Neutral, Negative)
-- Deep Learning using LSTM/BERT
-- Confidence Score Prediction
-- Explainable AI (SHAP/LIME)
+- Deep Learning (LSTM/BERT)
+- Emotion Detection
+- Multi-class Sentiment Classification
+- REST API using FastAPI
+- Docker Deployment
 - Cloud Deployment
-- REST API Integration
-- Docker Support
-
----
-
-## 🎯 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Natural Language Processing (NLP)
-- Data Cleaning
-- Feature Engineering
-- Machine Learning Model Training
-- Model Evaluation
-- Streamlit Web Application Development
-- Git & GitHub
-- Project Documentation
+- User Authentication
+- Database Integration
 
 ---
 
 ## 👩‍💻 Author
 
-**Nupur**
+**Nupur Sharma**
 
-Engineering Student | AI & Machine Learning Enthusiast
+📧 Engineering Student | AI & Machine Learning Enthusiast
+
+### GitHub
+
+https://github.com/Nupursharma4114
 
 ---
 
-## 📄 License
+## ⭐ Support
 
-This project is intended for educational and portfolio purposes.
+If you found this project helpful, consider giving it a **⭐ Star** on GitHub!
